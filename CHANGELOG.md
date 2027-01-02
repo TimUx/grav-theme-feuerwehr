@@ -1,3 +1,16 @@
+# v1.1.2
+## 01/02/2027
+
+1. [](#improved)
+    * Dependabot-Konfiguration entfernt, da das Theme keine Paket-Manifeste enthält
+    * Versionsangabe in `blueprints.yaml` wieder an das Release angeglichen
+
+# v1.1.1
+## 10/23/2026
+
+1. [](#improved)
+    * Dependabot-Konfiguration ergänzt (keine Änderungen am Theme selbst)
+
 # v1.1.0
 ## 07/31/2026
 
